@@ -30,7 +30,7 @@ const Model = () => {
       <primitive
         ref={modelRef}
         object={scene}
-        scale={0.5}
+        scale={1.5}
       />
     </Center>
   )

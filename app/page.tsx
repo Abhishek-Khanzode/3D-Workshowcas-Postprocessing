@@ -12,7 +12,7 @@ const page = () => {
     <>
       <div className="canvas w-full h-screen relative ">
         {/* <h1 className='text-9xl uppercase font-bold absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 '>ShowReel</h1> */}
-        <Canvas flat camera={{ fov: 45 }} gl={{ alpha: true }}>
+        <Canvas flat camera={{ fov: 100 }} gl={{ alpha: true }}>
           <ambientLight color="white" intensity={2.0} />
           <OrbitControls />
 
